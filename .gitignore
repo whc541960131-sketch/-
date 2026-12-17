@@ -1,0 +1,10 @@
+.env*
+*.pem
+*.key
+*.sqlite*
+.venv/
+node_modules/
+dist/
+data/
+__pycache__/
+*.log

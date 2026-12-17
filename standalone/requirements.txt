@@ -1,0 +1,26 @@
+# AI 版影刀 / ai-shadowbot 依赖
+# 执行与观测层（真实模式需要；dry_run 演示无需安装）
+pyautogui>=0.9.54
+Pillow>=9.0.0
+# 可选：窗口/坐标管理（Windows 焦点、窗口定位）
+pygetwindow>=0.0.9
+# 可选：护栏层全局热键监听（ESC/Ctrl+C 紧急停止）
+keyboard>=0.13.5
+# 可选：UIA 无障碍树观测（F025 元素级定位感知根基；真实模式 lazy import，仅 Windows 支持 UIA）
+pywinauto>=0.6.8
+# 可选：模板匹配定位通道（F029 像素级定位；优先 lazy import，未装则 numpy NCC 兜底）
+opencv-python-headless>=4.7.0
+# 模板匹配兜底依赖（numpy NCC），必装
+numpy>=1.24.0
+# 可选：浏览器 DOM 级自动化（F035；lazy import，未装则真实模式清晰 blocked）
+playwright>=1.40.0
+# 可选：办公节点包（F036；lazy import，未装则真实模式清晰 blocked）
+python-docx>=1.1.0
+pypdf>=4.0.0
+# LLM 规划层（OpenAI 兼容 function calling）
+openai>=1.0.0
+# 可选：本地 OCR 文字识别（F037；lazy import，未装则真实模式清晰 blocked）
+rapidocr_onnxruntime>=1.3.0
+# 测试
+pytest>=7.0.0
+httpx>=0.27,<1
